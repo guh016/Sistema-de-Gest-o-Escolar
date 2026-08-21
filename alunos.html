@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard Escolar - Lista de Alunos</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    
+    <div class="grid-container">
+        <header class="header">
+            <h1>Portão do Professor - Lista de Alunos</h1>
+        </header>
+
+        <nav class="menu">
+            <ul>
+                <li><a href="index.html">Visão Geral</a></li>
+                <li><a href="turmas.html">Turmas</a></li>
+                <li><a href="alunos.html" class="active">Alunos</a></li>
+                <li><a href="boletins.html">Boletins</a></li>
+            </ul>
+        </nav>
+
+        <main class="main">
+            <h2>Lista Geral de Estudantes</h2>
+
+            <div class="table-responsive">
+                <table class="data-table">
+                    <thead>
+                        <tr>
+                            <th>Foto</th>
+                            <th>Matrícula</th>
+                            <th>Nome Completo</th>
+                            <th>Turma</th>
+                            <th>Situação</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS16jbVenmpMJMXtGGMvUebi2TPcJvpkmP8_yO_5es_3Q&s=10" alt="Ana Silva" class="avatar-thumb" loading="lazy"></td>
+                            <td>20260101</td>
+                            <td>Ana Silva</td>
+                            <td>Dev. Sistemas - 1º Ano</td>
+                            <td><span class="status aprovado">Ativo</span></td>
+                        </tr>
+                        <tr>
+                            <td><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR71WoV_KEKgm9MwJ8bkjfF5EdXrEig1Z929qanHDQdjg&s=10" alt="Bruno Costa" class="avatar-thumb" width="100" loading="lazy"></td>
+                            <td>20260102</td>
+                            <td>Bruno Costa</td>
+                            <td>Dev. Sistemas - 2º Ano</td>
+                            <td><span class="status aprovado">Ativo</span></td>
+                        </tr>
+                        <tr>
+                            <td><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRur8tVMQ0Y89HA5VJjKN2M-h8PnM2x1i1KIk1Yt8q7BQ&s=10" alt="Diego Oliveira" class="avatar-thumb" loading="lazy"></td>
+                            <td>20260103</td>
+                            <td>Diego Oliveira</td>
+                            <td>Informática - 1º Ano</td>
+                            <td><span class="status aprovado">ativo</span></td>
+                        </tr>
+                        <tr>
+                            <td><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRCS70FSkzsLBZKW6JkHDAwk5EbK73JxvNKTdMKCGrfvw&s=10" alt="Carla Souza" class="avatar-thumb" loading="lazy"></td>
+                            <td>20260104</td>
+                            <td>Carla Souza</td>
+                            <td>Redes - 3º Ano</td>
+                            <td><span class="status atencao">Pendente</span></td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </main>
+
+        <footer class="footer">
+            <p>&copy; 2026 - FortinSystems. Todos os direitos reservados.</p>
+        </footer>
+    </div>
+</body>
+</html>
